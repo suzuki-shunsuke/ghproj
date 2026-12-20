@@ -4,7 +4,7 @@ import (
 	"fmt"
 
 	"github.com/spf13/afero"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v4"
 )
 
 func findConfig(fs afero.Fs, p string) (afero.File, error) {
